@@ -3,6 +3,7 @@ vim.cmd("set tabstop=4")
 vim.cmd("set softtabstop=4")
 vim.cmd("set shiftwidth=4")
 vim.cmd("set linebreak")
+
 vim.g.mapleader = " "
 vim.g.background = "dark"
 
@@ -25,3 +26,5 @@ vim.keymap.set('n', '<C-a>', 'ggVG')
 vim.keymap.set('n', '<C-s>', ':w<CR>')
 
 vim.cmd("set clipboard=unnamedplus")
+
+-- vim.cmd.colorscheme "solarized"
